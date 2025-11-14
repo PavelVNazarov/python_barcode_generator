@@ -1,0 +1,4 @@
+программа для генерации штрихкодов с данными из excel таблицы.
+
+
+pip install openpyxl reportlab pillow python-barcode
